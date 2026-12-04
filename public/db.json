@@ -1,0 +1,30 @@
+{
+    "games" : [
+    {
+        "cim": "UNDERTALE",
+        "ar": 3999,
+        "telepitve": true,
+        "platform": "PC, Playstation, Xbox, Nintendo Switch",
+        "tobbjatekos": false
+    },
+    {
+        "cim": "GTA VI",
+        "ar": 31999,
+        "telepitve": false,
+        "platform": "Playstation, Xbox",
+        "tobbjatekos": false
+    },
+    {
+        "cim": "League of Legends",
+        "ar": 0,
+        "telepitve": true,
+        "platform": "PC, Telefon",
+        "tobbjatekos": true
+    }
+
+
+
+    ]
+
+
+}

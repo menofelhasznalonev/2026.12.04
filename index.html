@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>2026.12.04</title>
+  </head>
+  <body>
+    <div class="container">
+      <div class="row">
+        <div class="col-sm-12">
+          <h1 style="text-align: center;">Videójátékok</h1>
+        </div>
+      </div>
+      <div class="row">
+        <div class="col-sm-12">
+          <table class="table">
+            <thead>
+              <tr>
+                <th>Cím</th>
+                <th>Ár</th>
+                <th>Telepítve</th>
+                <th>Platform</th>
+                <th>Többjátékos mód</th>
+              </tr>
+            </thead>
+            <tbody id="tableBody">
+
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <form action="">
+        <div class="row">
+          <div class="col-sm-6">
+            <input type="text" class="form-control" placeholder="Username" id="inputCim">
+          </div>
+          <div class="col-sm-6">
+            <input type="text" class="form-control" placeholder="Username" id="inputAr">
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-sm-3">
+            <label for="inputTelepitve">Telepítve? </label>
+            <input type="checkbox" class="form-check-input" id="inputTelepitve">
+          </div>
+          <div class="col-sm-3">
+            <label for="inputTobbjatekos">Többjátékos? </label>
+            <input type="checkbox" class="form-check-input" id="inputTobbjatekos">
+          </div>
+          <div class="col-sm-6">
+            <input type="text" class="form-control" placeholder="Username" id="inputPlatform">
+          </div>
+        </div>
+      </form>
+
+
+
+
+    </div>
+
+    <div id="app"></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
