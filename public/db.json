@@ -1,30 +1,61 @@
 {
-    "games" : [
+  "games": [
     {
-        "cim": "UNDERTALE",
-        "ar": 3999,
-        "telepitve": true,
-        "platform": "PC, Playstation, Xbox, Nintendo Switch",
-        "tobbjatekos": false
+      "cim": "UNDERTALE",
+      "ar": 3999,
+      "telepitve": true,
+      "platform": "PC, Playstation, Xbox, Nintendo Switch",
+      "tobbjatekos": false,
+      "id": "Q1fIZBfS2_Q"
     },
     {
-        "cim": "GTA VI",
-        "ar": 31999,
-        "telepitve": false,
-        "platform": "Playstation, Xbox",
-        "tobbjatekos": false
+      "cim": "GTA VI",
+      "ar": 31999,
+      "telepitve": false,
+      "platform": "Playstation, Xbox",
+      "tobbjatekos": false,
+      "id": "pFM8nm2w8bM"
     },
     {
-        "cim": "League of Legends",
-        "ar": 0,
-        "telepitve": true,
-        "platform": "PC, Telefon",
-        "tobbjatekos": true
+      "cim": "League of Legends",
+      "ar": 0,
+      "telepitve": true,
+      "platform": "PC, Telefon",
+      "tobbjatekos": true,
+      "id": "0wsadWw-EIY"
+    },
+    {
+      "cim": "asdasdasd",
+      "ar": 123,
+      "telepitve": true,
+      "platform": "asdasd",
+      "tobbjatekos": false,
+      "id": "qx0-FNnl42U"
+    },
+    {
+      "cim": "asdasdasd",
+      "ar": 123,
+      "telepitve": true,
+      "platform": "asdasd",
+      "tobbjatekos": false,
+      "id": "SBNdbe0tdXo"
+    },
+    {
+      "cim": "asdasdasd",
+      "ar": 123,
+      "telepitve": false,
+      "platform": "asdasd",
+      "tobbjatekos": false,
+      "id": "LeapixOrzeo"
+    },
+    {
+      "cim": "asdasdasd",
+      "ar": 123,
+      "telepitve": false,
+      "platform": "asdasd",
+      "tobbjatekos": false,
+      "id": "HxqF6kKcMrI"
     }
-
-
-
-    ]
-
-
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }
