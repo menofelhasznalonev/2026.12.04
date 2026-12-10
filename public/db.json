@@ -23,38 +23,6 @@
       "platform": "PC, Telefon",
       "tobbjatekos": true,
       "id": "0wsadWw-EIY"
-    },
-    {
-      "cim": "asdasdasd",
-      "ar": 123,
-      "telepitve": true,
-      "platform": "asdasd",
-      "tobbjatekos": false,
-      "id": "qx0-FNnl42U"
-    },
-    {
-      "cim": "asdasdasd",
-      "ar": 123,
-      "telepitve": true,
-      "platform": "asdasd",
-      "tobbjatekos": false,
-      "id": "SBNdbe0tdXo"
-    },
-    {
-      "cim": "asdasdasd",
-      "ar": 123,
-      "telepitve": false,
-      "platform": "asdasd",
-      "tobbjatekos": false,
-      "id": "LeapixOrzeo"
-    },
-    {
-      "cim": "asdasdasd",
-      "ar": 123,
-      "telepitve": false,
-      "platform": "asdasd",
-      "tobbjatekos": false,
-      "id": "HxqF6kKcMrI"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"
