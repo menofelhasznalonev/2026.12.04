@@ -22,7 +22,7 @@ const adatFelvetel = async (event) => {
   let tobbjatekos = document.getElementById("inputTobbjatekos").checked;
   let platform = document.getElementById("inputPlatform").value;
 
-  if (!isNaN(ar)) {
+  if (!isNaN(ar) && ar >= 0) {
     let ujJatek = {
       cim: cim,
       ar: ar,
@@ -106,13 +106,13 @@ async function tobbjatekosModositas (game) {
 
 async function arHozzaad (game) {
 
-    let modositottJatek = {
-      cim: game.cim,
-      ar: game.ar+1,
-      telepitve: game.telepitve,
-      platform: game.platform,
-      tobbjatekos: game.tobbjatekos
-    }
+  let modositottJatek = {
+    cim: game.cim,
+    ar: game.ar+1,
+    telepitve: game.telepitve,
+    platform: game.platform,
+    tobbjatekos: game.tobbjatekos
+  }
 
   const valasz = await fetch(`http://localhost:3000/games/${game.id}`, {
     method: "PUT",
@@ -129,6 +129,7 @@ async function arHozzaad (game) {
 
 async function arKivon (game) {
 
+  if (game.ar > 0) {
     let modositottJatek = {
       cim: game.cim,
       ar: game.ar-1,
@@ -148,6 +149,8 @@ async function arKivon (game) {
 
   await loadData();
   kiiratas();
+  }
+
 }
 
 
@@ -172,6 +175,7 @@ function kiiratas() {
     minuszGomb.addEventListener("click", () => arKivon(game))
     minuszGomb.textContent = "-"
     minuszGomb.className = "btn btn-danger"
+    minuszGomb.disabled = game.ar > 0 ? false : true;
     tableCol1_5.appendChild(minuszGomb)
 
     let tableCol2 = document.createElement("td");
