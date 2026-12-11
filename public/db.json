@@ -10,15 +10,15 @@
     },
     {
       "cim": "GTA VI",
-      "ar": 31999,
-      "telepitve": false,
+      "ar": 32004,
+      "telepitve": true,
       "platform": "Playstation, Xbox",
-      "tobbjatekos": false,
+      "tobbjatekos": true,
       "id": "pFM8nm2w8bM"
     },
     {
       "cim": "League of Legends",
-      "ar": 0,
+      "ar": 6,
       "telepitve": true,
       "platform": "PC, Telefon",
       "tobbjatekos": true,

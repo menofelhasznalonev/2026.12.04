@@ -58,6 +58,100 @@ const torles = async (id) => {
   kiiratas();
 }
 
+async function telepitveModositas (game) {
+
+  let modositottJatek = {
+      cim: game.cim,
+      ar: game.ar,
+      telepitve: !game.telepitve,
+      platform: game.platform,
+      tobbjatekos: game.tobbjatekos
+    }
+
+  const valasz = await fetch(`http://localhost:3000/games/${game.id}`, {
+    method: "PUT",
+    headers: {
+      "Content-Type": "application/json"
+    },
+    body: JSON.stringify(modositottJatek),
+
+  });
+
+  await loadData();
+  kiiratas();
+}
+
+async function tobbjatekosModositas (game) {
+
+  let modositottJatek = {
+      cim: game.cim,
+      ar: game.ar,
+      telepitve: game.telepitve,
+      platform: game.platform,
+      tobbjatekos: !game.tobbjatekos
+    }
+
+  const valasz = await fetch(`http://localhost:3000/games/${game.id}`, {
+    method: "PUT",
+    headers: {
+      "Content-Type": "application/json"
+    },
+    body: JSON.stringify(modositottJatek),
+
+  });
+
+  await loadData();
+  kiiratas();
+}
+
+async function arHozzaad (game) {
+
+    let modositottJatek = {
+      cim: game.cim,
+      ar: game.ar+1,
+      telepitve: game.telepitve,
+      platform: game.platform,
+      tobbjatekos: game.tobbjatekos
+    }
+
+  const valasz = await fetch(`http://localhost:3000/games/${game.id}`, {
+    method: "PUT",
+    headers: {
+      "Content-Type": "application/json"
+    },
+    body: JSON.stringify(modositottJatek),
+
+  });
+
+  await loadData();
+  kiiratas();
+}
+
+async function arKivon (game) {
+
+    let modositottJatek = {
+      cim: game.cim,
+      ar: game.ar-1,
+      telepitve: game.telepitve,
+      platform: game.platform,
+      tobbjatekos: game.tobbjatekos
+    }
+
+  const valasz = await fetch(`http://localhost:3000/games/${game.id}`, {
+    method: "PUT",
+    headers: {
+      "Content-Type": "application/json"
+    },
+    body: JSON.stringify(modositottJatek),
+
+  });
+
+  await loadData();
+  kiiratas();
+}
+
+
+
 function kiiratas() {
   let tableBody = document.getElementById("tableBody")
 
@@ -73,17 +167,42 @@ function kiiratas() {
     let tableCol1 = document.createElement("td");
     tableCol1.textContent = game.cim;
 
+    let tableCol1_5 = document.createElement("td");
+    let minuszGomb = document.createElement("button");
+    minuszGomb.addEventListener("click", () => arKivon(game))
+    minuszGomb.textContent = "-"
+    minuszGomb.className = "btn btn-danger"
+    tableCol1_5.appendChild(minuszGomb)
+
     let tableCol2 = document.createElement("td");
     tableCol2.textContent = game.ar + " Ft";
 
+    let tableCol2_5 = document.createElement("td");
+    let pluszGomb = document.createElement("button");
+    pluszGomb.addEventListener("click", () => arHozzaad(game));
+    pluszGomb.textContent = "+"
+    pluszGomb.className = "btn btn-success"
+    tableCol2_5.appendChild(pluszGomb);
+
+
     let tableCol3 = document.createElement("td");
-    tableCol3.textContent = game.telepitve? "Igen" : "Nem";
+    tableCol3.textContent = game.telepitve? "Igen\t" : "Nem\t";
+    let telepitveGomb = document.createElement("button");
+    telepitveGomb.addEventListener("click", () => telepitveModositas(game))
+    telepitveGomb.textContent = "Módosítás";
+    telepitveGomb.className = "btn btn-warning";
+    tableCol3.appendChild(telepitveGomb);
 
     let tableCol4 = document.createElement("td");
     tableCol4.textContent = game.platform;
 
     let tableCol5 = document.createElement("td");
-    tableCol5.textContent = game.tobbjatekos? "Igen" : "Nem";
+    tableCol5.textContent = game.tobbjatekos? "Igen\t" : "Nem\t";
+    let tobbjatekosGomb = document.createElement("button");
+    tobbjatekosGomb.addEventListener("click", () => tobbjatekosModositas(game))
+    tobbjatekosGomb.textContent = "Módosítás";
+    tobbjatekosGomb.className = "btn btn-warning";
+    tableCol5.appendChild(tobbjatekosGomb);
 
     let tableCol6 = document.createElement("td");
     let torlesGomb = document.createElement("button");
@@ -94,7 +213,9 @@ function kiiratas() {
 
 
     tableRow.appendChild(tableCol1);
+    tableRow.appendChild(tableCol1_5);
     tableRow.appendChild(tableCol2);
+    tableRow.appendChild(tableCol2_5);
     tableRow.appendChild(tableCol3);
     tableRow.appendChild(tableCol4);
     tableRow.appendChild(tableCol5);
